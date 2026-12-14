@@ -1,6 +1,6 @@
-AI Engineering Bootcamp Batch 2
-Nama: Satrio Adi Wibowo
-Absen: AI-70
+# AI Engineering Bootcamp Batch 2
+- Nama: Satrio Adi Wibowo
+- Absen: AI-70
 
 ---
 
@@ -136,6 +136,7 @@ Seluruh 5 dari 5 skenario uji (100%) berhasil diarahkan oleh router ke komponen 
 ---
 
 ## Struktur Repository & Kelengkapan Output
+```text
 ├── app/
 │   ├── __init__.py   # Inisialisasi package Python
 │   ├── main.py       # Entry point FastAPI, startup lifespan FAISS, & endpoint /ask
@@ -151,4 +152,5 @@ Seluruh 5 dari 5 skenario uji (100%) berhasil diarahkan oleh router ke komponen 
 ├── Dockerfile        # Konfigurasi container service API
 ├── requirements.txt  # Daftar dependensi Python
 └── README.md         # Dokumentasi project & hasil pengujian
+```
 
